@@ -19,10 +19,10 @@ mucho más.
 2. Aplica el parche [`HyperEmerald_ES.bps`](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/latest)
    con el [parcheador web](https://secava.github.io/secava-parcheador/), con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o con Floating IPS (Flips).
-3. El resultado es una ROM de 32 MB con **CRC32 `5C3D0C96`**. Juega con cualquier emulador de GBA (mGBA
+3. El resultado es una ROM de 32 MB con **CRC32 `8435B1E7`**. Juega con cualquier emulador de GBA (mGBA
    recomendado).
 
-Versión actual: **v0.57**. SHA-256 del parche: `1c6425776f5c4e8437b821b4d8cad8822c28714701e5bf02fb16187b60b69706`.
+Versión actual: **v0.58**. SHA-256 del parche: `57300fc53eed0046ec28f03bd9873329c8642fe03873c837faf7b5c789a6f9f1`.
 
 El parche se aplica **directamente a Pokémon Emerald USA**: no hace falta conseguir el hack chino ni aplicar antes el
 parche en inglés, porque ya los incluye.
@@ -88,9 +88,9 @@ Emerald hack, built on **Nn-Exe**'s English + quality-of-life patch (v2.0).
 2. Apply the patch [`HyperEmerald_ES.bps`](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/latest)
    with the [web patcher](https://secava.github.io/secava-parcheador/),
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS (Flips).
-3. The result is a 32 MB ROM with **CRC32 `5C3D0C96`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a 32 MB ROM with **CRC32 `8435B1E7`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v0.57**. Patch SHA-256: `1c6425776f5c4e8437b821b4d8cad8822c28714701e5bf02fb16187b60b69706`.
+Current version: **v0.58**. Patch SHA-256: `57300fc53eed0046ec28f03bd9873329c8642fe03873c837faf7b5c789a6f9f1`.
 
 The patch applies **directly to Pokémon Emerald USA**: you don't need the Chinese hack or the English patch, both are
 already included.
